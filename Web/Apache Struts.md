@@ -1,0 +1,4 @@
+- Apache Struts versions 2.3 to 2.3.34 and 2.5 to 2.5.16
+	- [ ] CVE-2018-11776
+	- [ ] https://github.com/arlyone/Apache-Struts-0Day-Exploit
+	- [ ] python Apache_Struts.py

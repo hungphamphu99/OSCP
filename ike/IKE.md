@@ -1,0 +1,3 @@
+- [ ] `ike-scan -P -M -A -n fakeID <Target-IP>`
+- [ ] `ike-scan -A <Target-IP>`
+- [ ] `ike-scan -A <Target-IP> --pskcrack=handshake.txt`

