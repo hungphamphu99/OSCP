@@ -1,4 +1,4 @@
-# OSCP Write-up: <Machine / Lab Name>
+# Access
 
 ## 1. Machine Information
 * **Target IP:** `192.168.x.187`
