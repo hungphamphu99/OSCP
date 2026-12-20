@@ -4,8 +4,7 @@
 * **Target IP:** `192.168.x.187`
 * **OS:** Windows
 * **Difficulty:** Intermediate
-* **Attack Summary:** Concise 1–2 sentence overview of the foothold and privilege escalation path (e.g., RCE via web application followed by privilege escalation through a misconfigured sudo rule / service / token).
-
+* **Attack Summary:** 
 ---
 
 ## 2. Reconnaissance & Enumeration
@@ -129,7 +128,19 @@ open www.revshells.com -> change Ip and Port -> PHP Ivan Sincek -> reverseshelli
 #### 3.2.2 Exploit
 First, Uploading `.htaccess` and `reverseshellivansincek.php16`
 
-![Upload .htaccess](./assets/Screenshot 2026-11-19 at 01.47.29.png)
+![Upload .htaccess](./assets/htaccess-upload.png)
+![Upload .reverseshellivansincek.php16](./assets/reverseshellivansincek.php16-upload.png)
+
+Start a `rlwrap`-wrapped Netcat listener to catch the incoming reverse shell:
+
+```bash
+rlwrap nc -lvnp <Port>
+```
+Access `http://access.offsec/Uploads/reverseshellivansincek.php16` to execute the uploaded payload and trigger an incoming reverse shell to the listener.
+Switch back to the listener terminal to verify the incoming reverse shell:
+![Reverse shell](./assets/reverse-shell.png)
+
+
 
 ---
 
