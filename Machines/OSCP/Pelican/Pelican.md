@@ -1,10 +1,10 @@
-# OSCP Write-up: Pelican
+# Pelican
 
 ## 1. Machine Information
 * **Target IP:** `192.168.x.98`
 * **OS:** Linux
 * **Difficulty:** Intermediate
-* **Attack Summary:** 
+- **Attack Summary:** Command injection on **Exhibitor for ZooKeeper v1.0** (`java.env script` field) via `$(<command>)` yielded a reverse shell as `charles`, and inspecting the root-owned `/usr/bin/password-store` binary with `strings` exposed the `root` password (`ClogKingpinInning731`) for privilege escalation via `su`. 
 ---
 
 ## 2. Reconnaissance & Enumeration
