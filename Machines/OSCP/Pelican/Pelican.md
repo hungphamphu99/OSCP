@@ -138,7 +138,8 @@ strings /usr/bin/password-store
 ```
 ![Root password found via strings on password-store](./assets/6-strings-password-store.png)
 
-Switching to root and enter the password `ClogKingpinInning731`
+Switching to root and enter the password `ClogKingpinInning731`:
+
 ![Root shell obtained via su](./assets/7-root-shell.png)
 
 ---
